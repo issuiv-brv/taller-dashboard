@@ -72,7 +72,6 @@ with st.expander("ℹ️ ¿Cómo funciona este dashboard?"):
 - **Pestaña 4:** prueba t de Student (con Welch si las varianzas difieren), IC al 95 %, prueba de respaldo Mann-Whitney y regresión lineal con Pearson.
 - **Pestaña 5:** K-means con k = 3, elegido por el mayor coeficiente de silueta; los segmentos se nombran según su perfil.
 - **Pestaña 6:** recomendaciones calculadas con los datos filtrados.
-""")
     with st.expander("🔒 Privacidad por diseño (Escenario B) y ética de datos"):
     st.markdown("""
     - **Minimización y anonimización en la ingesta:** Este dashboard consume únicamente datos analíticos anónimos (`ordenes_limpias.csv`). No se almacenan nombres, teléfonos, IMEI ni contraseñas.
