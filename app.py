@@ -73,6 +73,12 @@ with st.expander("ℹ️ ¿Cómo funciona este dashboard?"):
 - **Pestaña 5:** K-means con k = 3, elegido por el mayor coeficiente de silueta; los segmentos se nombran según su perfil.
 - **Pestaña 6:** recomendaciones calculadas con los datos filtrados.
 """)
+    with st.expander("🔒 Privacidad por diseño (Escenario B) y ética de datos"):
+    st.markdown("""
+    - **Minimización y anonimización en la ingesta:** Este dashboard consume únicamente datos analíticos anónimos (`ordenes_limpias.csv`). No se almacenan nombres, teléfonos, IMEI ni contraseñas.
+    - **Control ético de equipos:** En servicios sensibles (desbloqueo, formateo y cuenta Google), el **40.9%** de las órdenes históricas no registraban comprobante de propiedad, por lo que se recomienda exigirlo antes de recibir el equipo.
+    - **Origen de los datos:** Dataset simulado con semilla fija (`2026`) basado en la operación real del taller.
+    """)
 
 t1, t2, t3, t4, t5, t6 = st.tabs(["1 Resumen", "2 Exploración", "3 Calidad de datos", "4 Inferencia", "5 Segmentos", "6 Recomendación"])
 
